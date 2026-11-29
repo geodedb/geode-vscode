@@ -573,7 +573,7 @@
     "prepackage": "npm run fetch:ui:local && npm run fetch:bin:local && node scripts/collect-bundled-licenses.mjs && npm run compile"
   },
   "dependencies": {
-    "vscode-languageclient": "^11.0.0",
+    "vscode-languageclient": "^12.0.0",
     "vscode-ws-jsonrpc": "^4.0.2",
     "ws": "^8.22.0"
   },
@@ -592,7 +592,7 @@
     "eslint": "^10.12.0",
     "glob": "^14.0.0",
     "mocha": "^12.0.3",
-    "tar": "^7.5.22",
+    "tar": "^8.0.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "overrides": {
