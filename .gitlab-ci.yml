@@ -64,7 +64,7 @@ variables:
 build:
   interruptible: true
   stage: build
-  image: node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5
+  image: node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb
   before_script:
     - apk add --no-cache make git
   script:
@@ -82,7 +82,7 @@ build:
 lint:
   interruptible: true
   stage: test
-  image: node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5
+  image: node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb
   needs: [build]
   script:
     - npm run lint
@@ -93,7 +93,7 @@ lint:
 test:
   interruptible: true
   stage: test
-  image: node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5
+  image: node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb
   needs: [build]
   script:
     - npm run test
@@ -178,7 +178,7 @@ package:darwin-arm64:
 publish-marketplace:
   interruptible: false
   stage: publish
-  image: node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5
+  image: node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb
   needs:
     - job: package:linux-x64
       artifacts: true
@@ -257,7 +257,7 @@ publish-marketplace:
 publish-openvsx:
   interruptible: false
   stage: publish
-  image: node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5
+  image: node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb
   needs:
     - job: package:linux-x64
       artifacts: true
